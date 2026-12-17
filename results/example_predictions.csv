@@ -1,0 +1,11 @@
+Message,Predicted Label,Spam Probability (%)
+Congratulations! You won a free gift. Claim now!,spam,78.78
+"Hey, are we meeting for lunch today?",ham,0.23
+URGENT! Your account is blocked. Click this link.,spam,46.07
+I'll call you when I reach home.,ham,0.37
+Win a free vacation. Call now to claim!,spam,77.19
+Can you send me the notes from today's class?,ham,0.94
+You have won 5000 pounds. Reply WIN now!,spam,73.67
+Happy birthday! Have a wonderful day.,ham,0.75
+Limited offer! Get 50 percent discount today.,ham,29.37
+Don't forget to bring your assignment tomorrow.,ham,1.49
